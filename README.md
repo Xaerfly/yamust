@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="docs/logo.png" width="96" height="96" alt="">
+<img src="docs/icon.png" width="96" height="96" alt="">
 
-# Яндекс Музыка RS
+# Yamust
 
-**Интерфейс официального приложения Яндекс Музыки на Rust: один файл и в 13 раз меньше памяти.**
+**Форк Яндекс Музыки на Rust (yamusic-rs) с дизайном Material You Expressive.**
 
 [![Релиз](https://img.shields.io/github/v/release/SpolzerMod/yamusic-rs?label=%D1%80%D0%B5%D0%BB%D0%B8%D0%B7&color=ffd60a&labelColor=1c1c1f)](https://github.com/SpolzerMod/yamusic-rs/releases/latest)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b2b30?labelColor=1c1c1f)
